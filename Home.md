@@ -15,6 +15,6 @@ Version 2.0.0 includes some relevant upgrades:
  - REST API exposure
 
 ## Roadmap
- - Version 2.0.0-ALPHA - April 2020
- - Version 2.0.0-BETA - June 2020
- - Versione 2.0.0 - September 2020
+ - Version **2.0.0-ALPHA** - April 2020
+ - Version **2.0.0-BETA** - June 2020
+ - Version **2.0.0** final - September 2020
